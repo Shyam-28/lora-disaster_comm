@@ -1,0 +1,44 @@
+﻿DISASTER COMMUNICATION SYSTEM USING LoRa COMPONENTS LIST
+
+
+A. TRANSMITTER (TX) / VICTIM UNIT 
+1. ESP32 development board 
+2. LoRa
+transceiver module (SX1278 / Ra-02, as used in the prototype) 3. GPS module (NEO-6M) 
+4. Push-button switch for sending an emergency alert 
+5. Antenna suitable for the LoRa module 
+6. Connecting wires / jumper wires
+7. Breadboard or zero-PCB / prototype board
+
+
+B. RECEIVER (RX1) / RESCUE UNIT
+ 1. ESP32 development board
+ 2. LoRa
+transceiver module (SX1278 / Ra-02, as used in the prototype) 3. Buzzer for alert indication when a message is received 
+4. LED indicator(s) with suitable current-limiting resistors 
+5. Antenna suitable for the LoRa
+module 
+6. Connecting wires / jumper wires 7. Breadboard or zero-PCB 
+
+
+C. POWER SUPPLY AND COMMON HARDWARE
+ 1. Regulated 5 V supply / USB power
+source for ESP32
+ 2. Regulated 3.3 V supply for LoRa module (if not
+provided by the board)
+ 3. Voltage regulator / DC-DC converter modules,
+as required
+ 4. On/off switches
+ 5. Male-to-male and male-to-female jumper wires
+ 6. Resistors (for LEDs and any required interface circuits)
+ 7. Capacitors for supply decoupling / smoothing, as required 8. PCB,perfboard or mounting board 
+ 9. Enclosure, screws and spacers
+
+
+D. SOFTWARE / SECURITY REQUIREMENTS 
+1. Arduino IDE 
+2. ESP32 board support package
+ 3. LoRa communication library compatible with the
+selected module 
+4. AES-256 encryption implementation / compatible
+library integrated into the ESP32 firmware
